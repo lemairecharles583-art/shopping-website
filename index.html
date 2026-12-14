@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script'js"></script>
+</head>
+<body>
+      <!-- ============ HEADER / NAVBAR ============ -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        🍔 Food<span>Hub</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#">🏠 Home</a>
+        <a href="#">🍽️ Restaurants</a>
+        <a href="#">🛒 Stores</a>
+        <a href="#">🏪 Markets</a>
+        <a href="#">📞 Customer Care</a>
+      </nav>
+      <button class="cart-btn" id="cartBtn">
+        🛍️ Cart <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ CATEGORY TABS ============ -->
+  <div class="tabs">
+    <button class="tab active" data-tab="all">All Items</button>
+    <button class="tab" data-tab="restaurant">🍽️ Restaurants</button>
+    <button class="tab" data-tab="store">🛒 Stores</button>
+    <button class="tab" data-tab="market">🏪 Markets</button>
+  </div>
+
+  <!-- ============ SEARCH & FILTER ============ -->
+  <section class="toolbar">
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search meals, ingredients, stores, markets…"
+      autocomplete="off"
+    >
+    <select id="categoryFilter">
+      <option value="">All sources</option>
+      <option value="restaurant">Restaurants</option>
+      <option value="store">Stores</option>
+      <option value="market">Markets</option>
+    </select>
+  </section>
+
+  <!-- ============ MAIN CONTENT ============ -->
+  <main>
+    <p id="status" class="status">Loading delicious items…</p>
+    <div id="productGrid" class="grid"></div>
+  </main>
+
+  <!-- ============ CART DRAWER ============ -->
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="closeCart" class="close-btn">✕</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="cart-summary" id="cartSummary">
+      <div class="row"><span>Subtotal</span><span id="subtotal">₦0.00</span></div>
+      <div class="row"><span>Delivery</span><span id="delivery">₦0.00</span></div>
+      <div class="row"><span>Tax (7.5%)</span><span id="tax">₦0.00</span></div>
+      <div class="row total"><span>Total</span><span id="total">₦0.00</span></div>
+      <button id="checkoutBtn" class="checkout-btn">Place Order</button>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <!-- ============ TOAST ============ -->
+  <div id="toast" class="toast"></div>
+ </body>
+ </html>
